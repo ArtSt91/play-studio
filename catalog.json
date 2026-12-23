@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "themes": [
+    {
+      "id": "winter",
+      "name": "Полярная ночь",
+      "description": "Горная дорога, мягкий свет фар и падающий снег.",
+      "version": 1,
+      "minAppVersion": "0.4.0",
+      "style": "layout: winter;\nbackground: #050B16;\npanel: #111E31;\naccent: #56DCFF;\nsecondary: #A676FF;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #56DCFF;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: snow;\nspeed: 32;\nintensity: 70;\noutline: on;\nmotion: on;"
+    },
+    {
+      "id": "pitlane",
+      "name": "Пит-лейн",
+      "description": "Крупная скорость, тахометр и ярлыки слева.",
+      "version": 1,
+      "minAppVersion": "0.4.0",
+      "style": "layout: pitlane;\nbackground: #050B16;\npanel: #111E31;\naccent: #FF5772;\nsecondary: #FF1644;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #FF5772;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: off;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+    },
+    {
+      "id": "sunset",
+      "name": "Сансет",
+      "description": "Часы над городом и панель ярлыков справа.",
+      "version": 1,
+      "minAppVersion": "0.4.0",
+      "style": "layout: sunset;\nbackground: #050B16;\npanel: #111E31;\naccent: #FFBE80;\nsecondary: #EF637C;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #FFBE80;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 45;\noutline: on;\nmotion: on;"
+    },
+    {
+      "id": "spectrum",
+      "name": "Спектр",
+      "description": "Две круглые шкалы и автомобиль по центру.",
+      "version": 1,
+      "minAppVersion": "0.4.0",
+      "style": "layout: spectrum;\nbackground: #050B16;\npanel: #111E31;\naccent: #56DCFF;\nsecondary: #A676FF;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #56DCFF;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "description": "Сдержанные панели и мятные акценты.",
+      "version": 1,
+      "minAppVersion": "0.4.0",
+      "style": "layout: graphite;\nbackground: #191B22;\npanel: #30333C;\naccent: #5FE2BD;\nsecondary: #5CAFFF;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #5FE2BD;\nclock: #F4F7FF;\nplayer: #242731;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+    },
+    {
+      "id": "flow",
+      "name": "Поток",
+      "description": "Часы с кольцом из подвижных делений.",
+      "version": 1,
+      "minAppVersion": "0.4.0",
+      "style": "layout: flow;\nbackground: #050B16;\npanel: #111E31;\naccent: #5D9CFF;\nsecondary: #54F4E3;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #5D9CFF;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+    }
+  ]
+}
