@@ -7,7 +7,7 @@
       "description": "Горная дорога, мягкий свет фар и падающий снег.",
       "version": 1,
       "minAppVersion": "0.4.0",
-      "style": "layout: winter;\nbackground: #050B16;\npanel: #111E31;\naccent: #56DCFF;\nsecondary: #A676FF;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #56DCFF;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: snow;\nspeed: 32;\nintensity: 70;\noutline: on;\nmotion: on;"
+      "style": "layout: winter; background: #050B16; panel: #111E31; accent: #56DCFF; secondary: #A676FF; text: #F4F7FF; muted: #ADBED3; icons: #56DCFF; clock: #F4F7FF; player: #0A1221; controls: #F4F7FF; dock: bottom; mirror: off; view: front; lights: 76; effect: snow; speed: 32; intensity: 70; outline: on; motion: on;"
     },
     {
       "id": "pitlane",
@@ -15,7 +15,7 @@
       "description": "Крупная скорость, тахометр и ярлыки слева.",
       "version": 1,
       "minAppVersion": "0.4.0",
-      "style": "layout: pitlane;\nbackground: #050B16;\npanel: #111E31;\naccent: #FF5772;\nsecondary: #FF1644;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #FF5772;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: off;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+      "style": "layout: pitlane; background: #050B16; panel: #111E31; accent: #FF5772; secondary: #FF1644; text: #F4F7FF; muted: #ADBED3; icons: #FF5772; clock: #F4F7FF; player: #0A1221; controls: #F4F7FF; dock: bottom; mirror: off; view: front; lights: 76; effect: off; speed: 50; intensity: 35; outline: on; motion: on;"
     },
     {
       "id": "sunset",
@@ -23,7 +23,7 @@
       "description": "Часы над городом и панель ярлыков справа.",
       "version": 1,
       "minAppVersion": "0.4.0",
-      "style": "layout: sunset;\nbackground: #050B16;\npanel: #111E31;\naccent: #FFBE80;\nsecondary: #EF637C;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #FFBE80;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 45;\noutline: on;\nmotion: on;"
+      "style": "layout: sunset; background: #050B16; panel: #111E31; accent: #FFBE80; secondary: #EF637C; text: #F4F7FF; muted: #ADBED3; icons: #FFBE80; clock: #F4F7FF; player: #0A1221; controls: #F4F7FF; dock: bottom; mirror: off; view: front; lights: 76; effect: wave; speed: 50; intensity: 45; outline: on; motion: on;"
     },
     {
       "id": "spectrum",
@@ -31,7 +31,7 @@
       "description": "Две круглые шкалы и автомобиль по центру.",
       "version": 1,
       "minAppVersion": "0.4.0",
-      "style": "layout: spectrum;\nbackground: #050B16;\npanel: #111E31;\naccent: #56DCFF;\nsecondary: #A676FF;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #56DCFF;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+      "style": "layout: spectrum; background: #050B16; panel: #111E31; accent: #56DCFF; secondary: #A676FF; text: #F4F7FF; muted: #ADBED3; icons: #56DCFF; clock: #F4F7FF; player: #0A1221; controls: #F4F7FF; dock: bottom; mirror: off; view: front; lights: 76; effect: wave; speed: 50; intensity: 35; outline: on; motion: on;"
     },
     {
       "id": "graphite",
@@ -39,7 +39,7 @@
       "description": "Сдержанные панели и мятные акценты.",
       "version": 1,
       "minAppVersion": "0.4.0",
-      "style": "layout: graphite;\nbackground: #191B22;\npanel: #30333C;\naccent: #5FE2BD;\nsecondary: #5CAFFF;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #5FE2BD;\nclock: #F4F7FF;\nplayer: #242731;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+      "style": "layout: graphite; background: #191B22; panel: #30333C; accent: #5FE2BD; secondary: #5CAFFF; text: #F4F7FF; muted: #ADBED3; icons: #5FE2BD; clock: #F4F7FF; player: #242731; controls: #F4F7FF; dock: bottom; mirror: off; view: front; lights: 76; effect: wave; speed: 50; intensity: 35; outline: on; motion: on;"
     },
     {
       "id": "flow",
@@ -47,55 +47,63 @@
       "description": "Часы с кольцом из подвижных делений.",
       "version": 1,
       "minAppVersion": "0.4.0",
-      "style": "layout: flow;\nbackground: #050B16;\npanel: #111E31;\naccent: #5D9CFF;\nsecondary: #54F4E3;\ntext: #F4F7FF;\nmuted: #ADBED3;\nicons: #5D9CFF;\nclock: #F4F7FF;\nplayer: #0A1221;\ncontrols: #F4F7FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 76;\neffect: wave;\nspeed: 50;\nintensity: 35;\noutline: on;\nmotion: on;"
+      "style": "layout: flow; background: #050B16; panel: #111E31; accent: #5D9CFF; secondary: #54F4E3; text: #F4F7FF; muted: #ADBED3; icons: #5D9CFF; clock: #F4F7FF; player: #0A1221; controls: #F4F7FF; dock: bottom; mirror: off; view: front; lights: 76; effect: wave; speed: 50; intensity: 35; outline: on; motion: on;"
     },
     {
-      "id": "night_tokyo",
+      "id": "purple-night",
+      "name": "Фиолетовая ночь",
+      "description": "Неоновая ночь с фиолетовым свечением и звёздами.",
+      "version": 1,
+      "minAppVersion": "0.4.2",
+      "style": "layout: flow; background: #080414; panel: #201035; accent: #BB66FF; secondary: #FF48C4; text: #FFFFFF; muted: #C4AEDB; icons: #DA99FF; clock: #FFFFFF; player: #170B28; controls: #FFFFFF; dock: bottom; mirror: off; view: front; lights: 90; effect: wave; overlay: stars; speed: 45; intensity: 55; outline: on; motion: on;"
+    },
+    {
+      "id": "night-tokyo",
       "name": "Ночной Токио",
       "description": "Неоновые огни мегаполиса, бирюзовые и малиновые акценты.",
       "version": 1,
-      "minAppVersion": "0.4.0",
-      "style": "layout: sunset;\nbackground: #070614;\npanel: #121029;\naccent: #00F5D4;\nsecondary: #FF2A85;\ntext: #F8FAFC;\nmuted: #8E95B8;\nicons: #00F5D4;\nclock: #FFFFFF;\nplayer: #0D0B1E;\ncontrols: #FF2A85;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 95;\neffect: wave;\nspeed: 55;\nintensity: 75;\noutline: on;\nmotion: on;"
+      "minAppVersion": "0.4.2",
+      "style": "layout: sunset; background: #070614; panel: #141130; accent: #00F5D4; secondary: #FF2A85; text: #FFFFFF; muted: #9EA6CC; icons: #00F5D4; clock: #FFFFFF; player: #0E0B22; controls: #FF2A85; dock: bottom; mirror: off; view: front; lights: 95; effect: wave; overlay: stars; speed: 55; intensity: 70; outline: on; motion: on;"
     },
     {
-      "id": "streetlamp_snow",
+      "id": "streetlamp-snow",
       "name": "Фонарный снег",
       "description": "Тёплый янтарный свет фонарей и неспешный снегопад.",
       "version": 1,
-      "minAppVersion": "0.4.0",
-      "style": "layout: winter;\nbackground: #090C15;\npanel: #171C2B;\naccent: #FFB74D;\nsecondary: #FF8A65;\ntext: #FFF9F0;\nmuted: #A8B0C2;\nicons: #FFB74D;\nclock: #FFF9F0;\nplayer: #101420;\ncontrols: #FFE0B2;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 90;\neffect: snow;\nspeed: 22;\nintensity: 75;\noutline: on;\nmotion: on;"
+      "minAppVersion": "0.4.2",
+      "style": "layout: winter; background: #090C15; panel: #1A2033; accent: #FFB74D; secondary: #FF8A65; text: #FFF9F0; muted: #B5BDD1; icons: #FFB74D; clock: #FFF9F0; player: #111624; controls: #FFE0B2; dock: bottom; mirror: off; view: front; lights: 92; effect: snow; speed: 24; intensity: 75; outline: on; motion: on;"
     },
     {
-      "id": "new_year_market",
+      "id": "new-year-market",
       "name": "Новогодняя ярмарка",
-      "description": "Праздничное золото, рубиновые огни и зимняя атмосфера.",
+      "description": "Праздничное золото, рубиновые огни и зимний снегопад.",
       "version": 1,
-      "minAppVersion": "0.4.0",
-      "style": "layout: winter;\nbackground: #0B1914;\npanel: #152B23;\naccent: #FFD166;\nsecondary: #EF476F;\ntext: #FFFDF7;\nmuted: #9DB8AE;\nicons: #FFD166;\nclock: #FFD166;\nplayer: #0E2019;\ncontrols: #FFFDF7;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 100;\neffect: snow;\nspeed: 26;\nintensity: 85;\noutline: on;\nmotion: on;"
+      "minAppVersion": "0.4.2",
+      "style": "layout: winter; background: #0B1914; panel: #183329; accent: #FFD166; secondary: #EF476F; text: #FFFDF7; muted: #A8C4B9; icons: #FFD166; clock: #FFD166; player: #0F241C; controls: #FFFDF7; dock: bottom; mirror: off; view: front; lights: 100; effect: snow; speed: 28; intensity: 85; outline: on; motion: on;"
     },
     {
-      "id": "hot_planet",
+      "id": "hot-planet",
       "name": "Горячая планета",
       "description": "Огненно-оранжевые шкалы и тёмный вулканический фон.",
       "version": 1,
-      "minAppVersion": "0.4.0",
-      "style": "layout: spectrum;\nbackground: #120604;\npanel: #240D08;\naccent: #FF6B2B;\nsecondary: #FFB800;\ntext: #FFF5F0;\nmuted: #B88B7D;\nicons: #FF6B2B;\nclock: #FFB800;\nplayer: #1A0805;\ncontrols: #FFF5F0;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 88;\neffect: wave;\nspeed: 40;\nintensity: 65;\noutline: on;\nmotion: on;"
+      "minAppVersion": "0.4.2",
+      "style": "layout: spectrum; background: #140604; panel: #2B0F09; accent: #FF6B2B; secondary: #FFB800; text: #FFF5F0; muted: #C7998B; icons: #FF6B2B; clock: #FFB800; player: #1D0905; controls: #FFF5F0; dock: bottom; mirror: off; view: front; lights: 90; effect: wave; speed: 42; intensity: 65; outline: on; motion: on;"
     },
     {
-      "id": "floating_stars",
+      "id": "floating-stars",
       "name": "Парящие звёзды",
-      "description": "Глубокий космос, ледяное свечение и плавный орбитальный ритм.",
+      "description": "Глубокий космос, ледяное свечение и россыпь звёзд.",
       "version": 1,
-      "minAppVersion": "0.4.0",
-      "style": "layout: flow;\nbackground: #04060E;\npanel: #0E1426;\naccent: #7CE8FF;\nsecondary: #9D7BFF;\ntext: #F2F6FF;\nmuted: #7F8FA8;\nicons: #7CE8FF;\nclock: #FFFFFF;\nplayer: #080C1A;\ncontrols: #F2F6FF;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 65;\neffect: snow;\nspeed: 16;\nintensity: 60;\noutline: on;\nmotion: on;"
+      "minAppVersion": "0.4.2",
+      "style": "layout: flow; background: #04060E; panel: #10172E; accent: #7CE8FF; secondary: #9D7BFF; text: #F2F6FF; muted: #8DA0BD; icons: #7CE8FF; clock: #FFFFFF; player: #090E1F; controls: #F2F6FF; dock: bottom; mirror: off; view: front; lights: 70; effect: wave; overlay: stars; speed: 25; intensity: 60; outline: on; motion: on;"
     },
     {
-      "id": "northern_aurora",
+      "id": "northern-aurora",
       "name": "Северное сияние",
       "description": "Изумрудные и фиолетовые переливы арктической ночи.",
       "version": 1,
-      "minAppVersion": "0.4.0",
-      "style": "layout: flow;\nbackground: #041014;\npanel: #0C2229;\naccent: #2EE59D;\nsecondary: #A855F7;\ntext: #F0FDF9;\nmuted: #8CB3AC;\nicons: #2EE59D;\nclock: #F0FDF9;\nplayer: #07191F;\ncontrols: #F0FDF9;\ndock: bottom;\nmirror: off;\nview: front;\nlights: 82;\neffect: wave;\nspeed: 35;\nintensity: 55;\noutline: on;\nmotion: on;"
+      "minAppVersion": "0.4.2",
+      "style": "layout: flow; background: #041014; panel: #0E2830; accent: #2EE59D; secondary: #A855F7; text: #F0FDF9; muted: #96BDB6; icons: #2EE59D; clock: #F0FDF9; player: #081C23; controls: #F0FDF9; dock: bottom; mirror: off; view: front; lights: 85; effect: wave; overlay: stars; speed: 35; intensity: 60; outline: on; motion: on;"
     }
   ]
 }
